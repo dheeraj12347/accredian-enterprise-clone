@@ -1,0 +1,16 @@
+
+> accredian-enterprise-clone@0.1.0 dev
+> next dev --hostname 127.0.0.1 --port 3000
+
+▲ Next.js 16.2.4 (Turbopack)
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 2.0s
+Creating turbopack project { dir: 'C:\\Users\\DELL\\Desktop\\landing page', testMode: true }
+
+○ Compiling / ...
+ GET / 200 in 10.8s (next.js: 8.8s, application-code: 2.0s)
+ GET / 200 in 1701ms (next.js: 28ms, application-code: 1673ms)
+ GET /api/highlights 200 in 1650ms (next.js: 1462ms, application-code: 188ms)
+ GET / 200 in 986ms (next.js: 17ms, application-code: 968ms)
+ GET /api/highlights 200 in 46ms (next.js: 23ms, application-code: 23ms)
